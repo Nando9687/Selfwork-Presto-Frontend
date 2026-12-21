@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presto.it - Chi siamo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-presto">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Presto<span class="giallo">.it</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="annunci.html">Annunci</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="chi-siamo.html">Chi siamo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="mb-4">Chi siamo</h1>
+        <p>Presto.it è un sito di annunci dove puoi comprare e vendere oggetti usati, trovare un'auto o cercare qualcuno che ti dia una mano con un lavoro.</p>
+        <p>L'idea è semplice: pochi passaggi, annunci chiari e una ricerca facile da usare. Dare una seconda vita alle cose fa bene al portafoglio e anche all'ambiente.</p>
+
+        <!-- Numeri -->
+        <div class="row g-4 mt-3 text-center">
+            <div class="col-12 col-md-4">
+                <div class="box-numero p-4">
+                    <p class="numero" id="numAnnunci">0</p>
+                    <p class="mb-0">Annunci</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="box-numero p-4">
+                    <p class="numero" id="numUtenti">0</p>
+                    <p class="mb-0">Utenti</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="box-numero p-4">
+                    <p class="numero" id="numCitta">0</p>
+                    <p class="mb-0">Città</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-presto text-center py-4 mt-5">
+        <p class="mb-1">Presto.it - Compra e vendi vicino a te</p>
+        <small>Progetto realizzato durante il corso Hackademy di Aulab</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // fa salire il numero da 0 fino al valore finale
+        function contatore(id, finale, velocita) {
+            let elemento = document.querySelector(id);
+            let numero = 0;
+
+            let intervallo = setInterval(function () {
+                numero++;
+                elemento.innerHTML = numero;
+
+                if (numero == finale) {
+                    clearInterval(intervallo);
+                }
+            }, velocita);
+        }
+
+        // numeri di esempio
+        contatore('#numAnnunci', 24, 80);
+        contatore('#numUtenti', 150, 13);
+        contatore('#numCitta', 12, 160);
+    </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* colori del sito */
+:root {
+    --verde: #14532d;
+    --giallo: #facc15;
+}
+
+/* il footer resta in basso anche nelle pagine corte */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-presto,
+.footer-presto {
+    background-color: var(--verde);
+    color: white;
+}
+
+.footer-presto {
+    margin-top: auto !important;
+}
+
+main,
+section {
+    margin-bottom: 48px;
+}
+
+.navbar-presto .nav-link.active,
+.giallo {
+    color: var(--giallo);
+}
+
+h1,
+h2 {
+    color: var(--verde);
+}
+
+/* header della home */
+.header-presto {
+    background-color: var(--verde);
+    color: white;
+    padding: 90px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 6px solid var(--giallo);
+}
+
+.header-presto h1 {
+    color: white;
+}
+
+.btn-giallo {
+    background-color: var(--giallo);
+    color: var(--verde);
+    font-weight: bold;
+}
+
+.btn-giallo:hover {
+    background-color: #eab308;
+    color: var(--verde);
+}
+
+/* card degli annunci */
+.card-annuncio {
+    transition: 0.2s;
+}
+
+.card-annuncio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-annuncio img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.prezzo {
+    color: var(--verde);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* categorie in home */
+.box-categoria {
+    display: block;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--verde);
+    border: 2px solid var(--verde);
+    border-radius: 8px;
+}
+
+.box-categoria:hover {
+    background-color: var(--verde);
+    color: white;
+}
+
+/* filtri */
+.filtri {
+    background-color: #f3f4f6;
+    border-radius: 8px;
+}
+
+.form-check-input:checked {
+    background-color: var(--verde);
+    border-color: var(--verde);
+}
+
+.form-range::-webkit-slider-thumb {
+    background-color: var(--verde);
+}
+
+.form-range::-moz-range-thumb {
+    background-color: var(--verde);
+}
+
+/* numeri in chi siamo */
+.box-numero {
+    border-radius: 8px;
+    border-bottom: 4px solid var(--giallo);
+    background-color: #f3f4f6;
+}
+
+.numero {
+    color: var(--verde);
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 0;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presto.it - Annunci</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-presto">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Presto<span class="giallo">.it</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="annunci.html">Annunci</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chi-siamo.html">Chi siamo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="mb-4">Tutti gli annunci</h1>
+
+        <div class="row g-4">
+            <!-- Filtri -->
+            <div class="col-12 col-md-4 col-lg-3">
+                <div class="filtri p-3">
+                    <h2 class="h5">Filtri</h2>
+
+                    <label for="inputParola" class="form-label mt-2">Parola chiave</label>
+                    <input type="text" id="inputParola" class="form-control" placeholder="Es. divano">
+
+                    <p class="mt-3 mb-2">Categoria</p>
+                    <div id="filtroCategorie">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="categoria" id="Tutte" value="Tutte" checked>
+                            <label class="form-check-label" for="Tutte">Tutte</label>
+                        </div>
+                    </div>
+
+                    <label for="inputPrezzo" class="form-label mt-3">Prezzo massimo: <strong id="valorePrezzo"></strong></label>
+                    <input type="range" id="inputPrezzo" class="form-range" min="0" max="15000" step="10" value="15000">
+                </div>
+            </div>
+
+            <!-- Card -->
+            <div class="col-12 col-md-8 col-lg-9">
+                <p id="numeroAnnunci"></p>
+                <div class="row g-4" id="listaAnnunci"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-presto text-center py-4 mt-5">
+        <p class="mb-1">Presto.it - Compra e vendi vicino a te</p>
+        <small>Progetto realizzato durante il corso Hackademy di Aulab</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="annunci.js"></script>
+</body>
+</html>

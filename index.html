@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presto.it - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-presto">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Presto<span class="giallo">.it</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="annunci.html">Annunci</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chi-siamo.html">Chi siamo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="header-presto text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Compra e vendi in un attimo</h1>
+            <p class="lead">Su Presto.it trovi auto, telefoni, mobili e tanto altro.</p>
+            <a href="annunci.html" class="btn btn-giallo btn-lg">Vai agli annunci</a>
+        </div>
+    </header>
+
+    <!-- Ultimi annunci -->
+    <section class="container mt-5">
+        <h2 class="mb-4">Ultimi annunci</h2>
+        <div class="row g-4" id="ultimiAnnunci"></div>
+    </section>
+
+    <!-- Categorie -->
+    <section class="container mt-5">
+        <h2 class="mb-4">Categorie</h2>
+        <div class="row g-3" id="categorie"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-presto text-center py-4 mt-5">
+        <p class="mb-1">Presto.it - Compra e vendi vicino a te</p>
+        <small>Progetto realizzato durante il corso Hackademy di Aulab</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
